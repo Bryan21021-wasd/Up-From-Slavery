@@ -10,7 +10,7 @@
     
     <xsl:variable name="projSVG" select="document('../../xml/Up-From-Slavery.xml')"/>
     
-    <xsl:variable name="xspacer" select="30"/>
+    <xsl:variable name="xspacer" select="40"/>
     <xsl:variable name="yspacer" select="20"/>
     
     <xsl:template match="$projSVG">
@@ -23,7 +23,6 @@
                     <h1>Persons in each chapter of Up From Slavery, by frequency</h1>
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(50,400)">
-                            <!--<text x="0" y="{*$yspacer}"><xsl:apply-templates select="$"/></text>-->
                             <xsl:for-each select=".//chapter">
                                 <xsl:variable name="pers-relation" select=".//person/@relation"/>
                                 <xsl:variable name="chapter" select="@n"/>
@@ -32,7 +31,7 @@
                                     <xsl:sort select="count(current-group())" order="ascending"/>
                                     <xsl:variable name="pers-frequency" select="count(current-group())"/>
                                     <xsl:if test="@relation='mother'">
-                                    <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="red"/>
+                                    <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="7" fill="red" stroke="black" stroke-width="2"/>
                                     </xsl:if>
                                     <xsl:if test="@relation='brother'">
                                         <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="yellow"/>
@@ -40,11 +39,11 @@
                                     <xsl:if test="@relation='sister'">
                                         <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="green"/>
                                     </xsl:if>
-                                    <text x="{$chapNum*$xspacer}" y="20"><xsl:apply-templates select="$chapter"/></text>
+                                    <text x="{$chapNum*$xspacer}" y="20" text-anchor="middle"><xsl:apply-templates select="$chapter"/></text>
                                     
                                 </xsl:for-each-group>
                                 <text x="650" y="-380">- mother</text>
-                                <circle cx="640" cy="-385" r="5" fill="red"/>
+                                <circle cx="640" cy="-385" r="7" fill="red" stroke="black" stroke-width="2"/>
                                 <text x="650" y="-360">- brother</text>
                                 <circle cx="640" cy="-365" r="5" fill="yellow"/>
                                 <text x="650" y="-340">- sister</text>
@@ -52,6 +51,23 @@
                             </xsl:for-each>
                             <line x1="0" y1="0" x2="0" y2="-400" stroke="blue" stroke-width="1"/>
                             <line x1="0" y1="0" x2="800" y2="0" stroke="blue" stroke-width="1"/>
+                            <text x="{-1*$xspacer}" y="{-1*$yspacer +5}">1</text>
+                            <text x="{-1*$xspacer}" y="{-2*$yspacer +5}">2</text>
+                            <text x="{-1*$xspacer}" y="{-3*$yspacer +5}">3</text>
+                            <text x="{-1*$xspacer}" y="{-4*$yspacer +5}">4</text>
+                            <text x="{-1*$xspacer}" y="{-5*$yspacer +5}">5</text>
+                            <text x="{-1*$xspacer}" y="{-6*$yspacer +5}">6</text>
+                            <text x="{-1*$xspacer}" y="{-7*$yspacer +5}">7</text>
+                            <text x="{-1*$xspacer}" y="{-8*$yspacer +5}">8</text>
+                            <text x="{-1*$xspacer}" y="{-9*$yspacer +5}">9</text>
+                            <text x="{-1*$xspacer}" y="{-10*$yspacer +5}">10</text>
+                            <text x="{-1*$xspacer}" y="{-11*$yspacer +5}">11</text>
+                            <text x="{-1*$xspacer}" y="{-12*$yspacer +5}">12</text>
+                            <text x="{-1*$xspacer}" y="{-13*$yspacer +5}">13</text>
+                            <text x="{-1*$xspacer}" y="{-14*$yspacer +5}">14</text>
+                            <text x="{-1*$xspacer}" y="{-15*$yspacer +5}">15</text>
+                            <text x="{-1*$xspacer}" y="{-16*$yspacer +5}">16</text>
+                            <text x="{-1*$xspacer}" y="{-17*$yspacer +5}">17</text>
                         </g>
                     </svg>
                 </body>
