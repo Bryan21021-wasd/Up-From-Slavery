@@ -20,7 +20,7 @@
                 <head><title>Up From Slavery</title></head>
                 <body>
                     <ul>
-                        <li><xsl:apply-templates select=".//chapter" mode="toc"/></li>
+                        <xsl:apply-templates select=".//chapter" mode="toc"/>
                     </ul> <!-- KR This should be making a table of contents of the chapters -->
                     
                     
@@ -38,19 +38,9 @@
         </xsl:result-document>
     </xsl:template>
     
-    <!--<xsl:template match="chapter" mode="toc">
-        <h2>Chapter <xsl:apply-templates select="@n"/> (<xsl:apply-templates select="@num"/>)</h2>
-        <p><xsl:apply-templates/></p> <!-\- KR This is meant to create a numbered list of the chapters -\->
-    </xsl:template>-->
-    
     <xsl:template match="chapter" mode="toc">
-        <li><a href="#{@num}">Chapter <xsl:apply-templates select="@n"/> (<xsl:apply-templates select="@num"/>): <xsl:apply-templates select="title [1]" mode="toc"/> </a></li>
+        <li><a href="#{title[1]}"><xsl:apply-templates select="title [1]" mode="toc"/></a></li>
     </xsl:template> <!-- This is meant to list the chapter title with the corresponding chapters in the list -->
-    
-    <!--<xsl:template match="chapter"><xsl:text>Chapter </xsl:text>
-        <h2 id="{@num}"><xsl:apply-templates select="/title"/></h2> 
-        <xsl:apply-templates/><br/>--> <!-- attempt to create a link that brings you to the text of each chapter -->
-    <!--</xsl:template>-->
     
     <xsl:template match="title" mode="toc">
         <xsl:apply-templates/>
@@ -58,7 +48,7 @@
 
            
     <xsl:template match="chapter">
-        <div id="{@num}"><xsl:apply-templates/></div>
+        <div id="{title [1]}"> <a href="#">Back to top</a><xsl:apply-templates/></div>
     </xsl:template>
     
     <xsl:template match="p">
@@ -68,7 +58,6 @@
     <xsl:template match="title">
         <h2><xsl:apply-templates/></h2>
     </xsl:template>
-<!--    Not sure if this is the one that's supposed to have the id, does not link it in the html-->
     <!--To connect the css to the html and let the properties show up.-->
     
     <xsl:template match="person">
