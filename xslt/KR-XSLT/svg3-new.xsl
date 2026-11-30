@@ -5,7 +5,7 @@
     xmlns:math="http://www.w3.org/2005/xpath-functions/math"
     exclude-result-prefixes="xs math"
     version="3.0">
-    
+    <!-- create a second/third graph to measure string length or percent of each theme in chapter -->
     
     <xsl:output method="html" encoding="utf-8" doctype-system="about:legacy-compact" omit-xml-declaration="yes"/>
     <xsl:variable name="UFS" select="document('../../xml/Up-From-Slavery.xml')"/>
@@ -21,10 +21,22 @@
                 <body>
                     <h1>Project Themes Mentioned in Each Chapter</h1> <!-- KR goal is to create a bar graph that lists theme occurances in each chapter -->
                     <svg viewBox="0 0 1000 1000">
-                        <g transform="translate(150,10)">
+                        <g transform="translate(150,12)">
+                            <line x1="570" x2="730" y1="-10" y2="-10" stoke-width="1" stroke="black"/>
+                            <line x1="570" x2="730" y1="60" y2="60" stroke-width="1" stroke="black"/>
+                            <line x1="570" x2="570" y1="-10" y2="60" stroke-width="1" stroke="black"/>
+                            <line x1="730" x2="730" y1="-10" y2="60" stroke-width="1" stroke="black"/>
                             <g transform="translate(600,5)"> 
-                                <text>Key</text>
+                                <text>Key</text></g>
+                                <g transform="translate(600,30)">
+                                <text>Education</text>
+                                </g>
+                                <g transform="translate(600,50)">
+                                    <text>Inequality</text>
                             </g>
+                            <line x1="680" x2="700" y1="27" y2="27" stroke-width="4" stroke="purple"/>
+                            <line x1="680" x2="700" y1="47" y2="47" stroke-width="4" stroke="yellow"/>
+                            
                             <xsl:for-each select=".//chapter[@num]">
                                 <xsl:variable name="chapnum" select="count(preceding::chapter[@num])+1"/>
                                                                                                                             
@@ -49,7 +61,7 @@
                                 <!-- KR this will place the count after each bar -->
                                 <text x="{$xspacer*$education-count+10}" y="{$yspacer*$chapnum+5}" text-anchor="right">
                                     <xsl:value-of select="$education-count"/></text>
-                                <text x="{$xspacer*$inequality-count+10}" y="{$yspacer*$chapnum+20}" text-anchor="right">
+                                <text x="{$xspacer*$inequality-count+10}" y="{$yspacer*$chapnum+16}" text-anchor="right">
                                     <xsl:value-of select="$inequality-count"/></text>
                                 
                             </xsl:for-each>
