@@ -2,9 +2,17 @@
 <html>
     <head>
         <title>Graphs And Data</title>
+        <link type="text/css" href="start-page.css" rel="stylesheet" />
+        <script src="JavaScript-BC/JavaScriptEX-One.js">/**/</script>
+
+        <!--<script type="text/javascript" src="JavaScript-BC/JavaScriptEX-One.js">/**/</script>-->
     </head>
     <body>
         Test
-        <img src="../xslt/BC-XSLT/Results/BC-SVG-3-results.svg" style="transform: translate(100px,100px)" alt="A graph of the historical references throughout up from slavery"/>
+        <span><img src="../xslt/BC-XSLT/Results/BC-SVG-3-results.svg" id="BC-SVG" style="transform: translate(100px,100px)" alt="A graph of the historical references throughout up from slavery"/></span>
+        <div>
+            <button onclick="hideImage()">Hide Graph</button>
+            <button onclick="showImage()">Show Graph</button>
+        </div>
     </body>
 </html>
