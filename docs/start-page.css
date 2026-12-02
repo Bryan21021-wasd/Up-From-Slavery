@@ -1,3 +1,9 @@
 body{background-color: #F5F5DC;}
 span.test {color: #F5F5DC}
 span.rq {font-weight: normal}
+.BC-SVG {
+  width: 100%;
+  max-width: 1000px;
+  height: 100%;
+  object-fit: contain; /* Prevents stretching */
+}
