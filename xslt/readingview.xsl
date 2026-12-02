@@ -40,8 +40,11 @@
                 </body>
                 
                 <head><title>Up From Slavery</title>
-                    <link rel="stylesheet" type="text/css" href="../xslt/JillianGrgic/exercise-e-JLG.css"/></head>
-                <link rel="stylesheet" type="text/css" href="../docs/dropdown_menuGD.css"/>
+                    <link rel="stylesheet" type="text/css" href="../docs/readingview.css"/>
+                    <link rel="stylesheet" type="text/css" href="../docs/dropdown_menuGD.css"/>
+                    <link rel="stylesheet" type="text/css" href="../docs/start-page.css"/>
+                </head>
+                
                 <body>
                     <xsl:apply-templates select=".//chapter"/>
                     <xsl:apply-templates select="/title"/>
@@ -84,6 +87,10 @@
     
     <xsl:template match="HistRef">
         <span class="HistRef"><xsl:apply-templates/></span>
+    </xsl:template>
+    
+    <xsl:template match="tone">
+        <span class="tone"><xsl:apply-templates/></span>
     </xsl:template>
     
 </xsl:stylesheet>
