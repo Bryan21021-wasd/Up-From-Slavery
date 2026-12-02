@@ -1,7 +1,10 @@
-window.onload = alert('This message came from loading the window!');
+function formatImage() {
+    document.getElementById("BC-SVG").style.display = "inline";
+    }
+window.onload = formatImage();
 function hideImage() {
     document.getElementById("BC-SVG").style.display = "none";
   }
   function showImage() {
-    document.getElementById("BC-SVG").style.display = "";
+    document.getElementById("BC-SVG").style.display = "inline";
   }
