@@ -1,0 +1,1 @@
+window.onload = alert('Testing to ensure this works!');
