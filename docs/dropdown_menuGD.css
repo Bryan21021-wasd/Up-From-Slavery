@@ -35,3 +35,28 @@
 {
     display: block;
 }
+nav 
+{
+background-color: #B7D49B;
+text-align: center; 
+width: 100%; 
+}       
+    
+nav div 
+{
+padding: 14px 20px; 
+display: inline-block; 
+}      
+      
+nav a 
+{
+font-size: 23px;
+text-decoration: none; 
+color: black; 
+}
+        
+nav div:hover 
+{
+background-color: #555; 
+color: white; 
+}
