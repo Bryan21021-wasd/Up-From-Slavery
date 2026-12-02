@@ -19,6 +19,19 @@
             <html>
                 <head><title>Up From Slavery</title></head>
                 <body>
+                    <hr/>
+                    <nav>
+                        <div class=""><a href="index.html">Home</a></div>   
+                        <div><a href="About.html">About</a></div>
+                        <div><a href="peoplepage.html">People</a></div>
+                        <div><a href="readingview.html">Full Text</a></div>
+                        <div class="dropdown"><a href="">Graphs and Data</a>
+                            <div class="dropdown-content">
+                                
+                            </div>
+                        </div>
+                    </nav>
+                    <hr/>
                     <ul>
                         <xsl:apply-templates select=".//chapter" mode="toc"/>
                     </ul> <!-- KR This should be making a table of contents of the chapters -->
@@ -28,6 +41,7 @@
                 
                 <head><title>Up From Slavery</title>
                     <link rel="stylesheet" type="text/css" href="../xslt/JillianGrgic/exercise-e-JLG.css"/></head>
+                <link rel="stylesheet" type="text/css" href="../docs/dropdown_menuGD.css"/>
                 <body>
                     <xsl:apply-templates select=".//chapter"/>
                     <xsl:apply-templates select="/title"/>
