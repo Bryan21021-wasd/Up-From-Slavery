@@ -34,10 +34,22 @@
                                     <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="7" fill="red" stroke="black" stroke-width="2"/>
                                     </xsl:if>
                                     <xsl:if test="@relation='brother'">
-                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="yellow"/>
+                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="orange"/>
                                     </xsl:if>
                                     <xsl:if test="@relation='sister'">
                                         <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="green"/>
+                                    </xsl:if>
+                                    <xsl:if test="@relation='adopted-brother'">
+                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="3.5" fill="blue"/>
+                                    </xsl:if>
+                                    <xsl:if test="@relation='wife'">
+                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="gold"/>
+                                    </xsl:if>
+                                    <xsl:if test="@relation='son'">
+                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="silver"/>
+                                    </xsl:if>
+                                    <xsl:if test="@relation='daughter'">
+                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="pink"/>
                                     </xsl:if>
                                     <text x="{$chapNum*$xspacer}" y="20" text-anchor="middle"><xsl:apply-templates select="$chapter"/></text>
                                     
@@ -45,9 +57,17 @@
                                 <text x="650" y="-380">- mother</text>
                                 <circle cx="640" cy="-385" r="7" fill="red" stroke="black" stroke-width="2"/>
                                 <text x="650" y="-360">- brother</text>
-                                <circle cx="640" cy="-365" r="5" fill="yellow"/>
+                                <circle cx="640" cy="-365" r="5" fill="orange"/>
                                 <text x="650" y="-340">- sister</text>
                                 <circle cx="640" cy="-345" r="5" fill="green"/>
+                                <text x="650" y="-320">- adopted-brother</text>
+                                <circle cx="640" cy="-325" r="3.5" fill="blue"/>
+                                <text x="650" y="-300">- wife</text>
+                                <circle cx="640" cy="-305" r="5" fill="gold"/>
+                                <text x="650" y="-280">- son</text>
+                                <circle cx="640" cy="-285" r="5" fill="silver"/>
+                                <text x="650" y="-260">- daughter</text>
+                                <circle cx="640" cy="-265" r="5" fill="pink"/>
                             </xsl:for-each>
                             <line x1="0" y1="0" x2="0" y2="-400" stroke="blue" stroke-width="1"/>
                             <line x1="0" y1="0" x2="800" y2="0" stroke="blue" stroke-width="1"/>
