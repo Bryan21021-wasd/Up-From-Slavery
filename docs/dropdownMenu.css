@@ -27,7 +27,7 @@
 /* Style for the dropdown menu links on hover */
 .dropdown-content a:hover 
 {
-    background-color: #DDE3BA;
+    background-color: #F5F5DC;
 }
 
 /* Show the dropdown menu content when hovering over the dropdown */
@@ -37,7 +37,7 @@
 }
 nav 
 {
-background-color: #B7D49B;
+background-color: #F5F5DC;
 text-align: center; 
 width: 100%; 
 }       
