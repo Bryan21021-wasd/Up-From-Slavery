@@ -17,7 +17,11 @@
         <xsl:result-document method="xhtml" indent="yes" href="readingview.html">
             
             <html>
-                <head><title>Up From Slavery</title></head>
+                <head><title>Up From Slavery</title>
+                <link rel="stylesheet" type="text/css" href="../docs/readingview.css"/>
+                <link rel="stylesheet" type="text/css" href="../docs/dropdownMenu.css"/>
+                    <link rel="stylesheet" type="text/css" href="../docs/start-page.css"/>
+                </head>
                 <body>
                     <hr/>
                     <nav>
@@ -35,17 +39,7 @@
                     <ul>
                         <xsl:apply-templates select=".//chapter" mode="toc"/>
                     </ul> <!-- KR This should be making a table of contents of the chapters -->
-                    
-                    
-                </body>
-                
-                <head><title>Up From Slavery</title>
-                    <link rel="stylesheet" type="text/css" href="../docs/readingview.css"/>
-                    <link rel="stylesheet" type="text/css" href="../docs/dropdownMenu.css"/>
-                    <link rel="stylesheet" type="text/css" href="../docs/start-page.css"/>
-                </head>
-                
-                <body>
+                 
                     <xsl:apply-templates select=".//chapter"/>
                     <xsl:apply-templates select="/title"/>
                     <xsl:apply-templates select=".//p"/>
