@@ -1,17 +1,17 @@
 window.onload = alert('Testing to ensure this works!');
 function showTone() {
-var chars = document.getElementsByClassName("tone");
-classList.toggle("on")
+var tones = document.getElementsByClassName("tone");
+tones.classList.toggle("on")
 }
 function showPeople() {
-var chars = document.getElementsByClassName("person");
-classList.toggle("on")
+var people = document.getElementsByClassName("person");
+people.classList.toggle("on")
 }
 function showHistRefs() {
-var chars = document.getElementsByClassName("HistRef");
-classList.toggle("on")
+var HistRefs = document.getElementsByClassName("HistRef");
+HistRefs.classList.toggle("on")
 }
 function showProjects() {
-var chars = document.getElementsByClassName("project");
-classList.toggle("on")
+var projects = document.getElementsByClassName("project");
+projects.classList.toggle("on")
 }

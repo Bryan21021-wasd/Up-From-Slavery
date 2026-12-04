@@ -14,13 +14,14 @@
         
         
         
-        <xsl:result-document method="xhtml" indent="yes" href="readingview.html">
+        <xsl:result-document method="xhtml" indent="yes" href="../docs/readingview.html">
             
             <html>
                 <head><title>Up From Slavery</title>
                 <link rel="stylesheet" type="text/css" href="../docs/readingview.css"/>
                 <link rel="stylesheet" type="text/css" href="../docs/dropdownMenu.css"/>
                     <link rel="stylesheet" type="text/css" href="../docs/start-page.css"/>
+                    <script src="JavaScript-BC/JavaScriptRV.js">/**/</script>
                 </head>
                 <body>
                     <hr/>
@@ -35,6 +36,12 @@
                             </div>
                         </div>
                     </nav>
+                    <div>
+                        <button onclick="showTone()">Show/Hide Tones</button>
+                        <button onclick="showPeople()">Show/Hide People</button>
+                        <button onclick="showHistRefs()">Show/Hide Historical References</button>
+                        <button onclick="showProjects()">Show/Hide Projects</button>
+                    </div>
                     <hr/>
                     <ul>
                         <xsl:apply-templates select=".//chapter" mode="toc"/>
