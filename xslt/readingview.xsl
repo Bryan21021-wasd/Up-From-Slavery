@@ -27,7 +27,7 @@
                         <div><a href="readingview.html">Full Text</a></div>
                         <div class="dropdown"><a href="">Graphs and Data</a>
                             <div class="dropdown-content">
-                                <a href="GraphsAndData.html">Historical References</a>
+                                <a href="../docs/GraphsAndData.html">Historical References</a>
                             </div>
                         </div>
                     </nav>
