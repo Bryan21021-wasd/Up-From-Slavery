@@ -8,7 +8,7 @@
     
     <xsl:output method="xhtml" encoding="utf-8" doctype-system="about:legacy-compat" omit-xml-declaration="yes"/>
     
-    <xsl:variable name="xmlMarkup" select="document('../../xml/JillianGrgic/JG_Up-From-Slavery_Mark-Up.xml')"/>
+    <xsl:variable name="xmlMarkup" select="document('../../xml/Up-From-Slavery.xml')"/>
     
     <xsl:template match="$xmlMarkup">
         <xsl:result-document method="xhtml" indent="yes" href="Exercise-E-Output.html">
