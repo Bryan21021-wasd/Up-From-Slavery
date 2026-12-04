@@ -1,0 +1,62 @@
+.dropdown 
+{
+    position: relative;
+    display: inline-block;
+}
+
+/* Style for the dropdown menu content */
+.dropdown-content 
+{
+    display: none;
+    position: absolute;
+    background-color: #DDE3BA;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+/* Style for the dropdown menu links */
+.dropdown-content a 
+{
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Style for the dropdown menu links on hover */
+.dropdown-content a:hover 
+{
+    background-color: #DDE3BA;
+}
+
+/* Show the dropdown menu content when hovering over the dropdown */
+.dropdown:hover .dropdown-content 
+{
+    display: block;
+}
+nav 
+{
+background-color: #B7D49B;
+text-align: center; 
+width: 100%; 
+}       
+    
+nav div 
+{
+padding: 14px 20px; 
+display: inline-block; 
+}      
+      
+nav a 
+{
+font-size: 23px;
+text-decoration: none; 
+color: black; 
+}
+        
+nav div:hover 
+{
+background-color: #555; 
+color: white; 
+}

@@ -27,7 +27,7 @@
                         <div><a href="readingview.html">Full Text</a></div>
                         <div class="dropdown"><a href="">Graphs and Data</a>
                             <div class="dropdown-content">
-                                
+                                <a href="GraphsAndData.html">Historical References</a>
                             </div>
                         </div>
                     </nav>
@@ -41,7 +41,7 @@
                 
                 <head><title>Up From Slavery</title>
                     <link rel="stylesheet" type="text/css" href="../docs/readingview.css"/>
-                    <link rel="stylesheet" type="text/css" href="../docs/dropdown_menuGD.css"/>
+                    <link rel="stylesheet" type="text/css" href="../docs/dropdownMenu.css"/>
                     <link rel="stylesheet" type="text/css" href="../docs/start-page.css"/>
                 </head>
                 
