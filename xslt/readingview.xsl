@@ -18,9 +18,9 @@
             
             <html>
                 <head><title>Up From Slavery</title>
-                <link rel="stylesheet" type="text/css" href="../docs/readingview.css"/>
-                <link rel="stylesheet" type="text/css" href="../docs/dropdownMenu.css"/>
-                    <link rel="stylesheet" type="text/css" href="../docs/start-page.css"/>
+                <link rel="stylesheet" type="text/css" href="readingview.css"/>
+                <link rel="stylesheet" type="text/css" href="dropdownMenu.css"/>
+                    <link rel="stylesheet" type="text/css" href="start-page.css"/>
                     <script src="JavaScript-BC/JavaScriptRV.js">/**/</script>
                 </head>
                 <body>
