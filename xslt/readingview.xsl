@@ -28,11 +28,12 @@
                     <nav>
                         <div class=""><a href="index.html">Home</a></div>   
                         <div><a href="About.html">About</a></div>
-                        <div><a href="peoplepage.html">People</a></div>
+                        <div><a href="peoplepage.html">People in Booker T. Washington's Family</a></div>
                         <div><a href="readingview.html">Full Text</a></div>
                         <div class="dropdown"><a href="">Graphs and Data</a>
                             <div class="dropdown-content">
-                                <a href="../docs/GraphsAndData.html">Historical References</a>
+                                <a href="GraphsAndData.html">Historical References</a>
+                                <a href="PersonFrequencyGraph.html">Person Frequency</a>
                             </div>
                         </div>
                     </nav>
