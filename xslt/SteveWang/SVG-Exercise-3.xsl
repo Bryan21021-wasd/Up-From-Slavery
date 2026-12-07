@@ -43,7 +43,7 @@
                                         <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="3.5" fill="blue"/>
                                     </xsl:if>
                                     <xsl:if test="@relation='wife'">
-                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="gold"/>
+                                        <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="purple"/>
                                     </xsl:if>
                                     <xsl:if test="@relation='son'">
                                         <circle cx="{$chapNum*$xspacer}" cy="{-$pers-frequency*$yspacer}" r="5" fill="silver"/>
@@ -63,7 +63,7 @@
                                 <text x="650" y="-320">- adopted-brother</text>
                                 <circle cx="640" cy="-325" r="3.5" fill="blue"/>
                                 <text x="650" y="-300">- wife</text>
-                                <circle cx="640" cy="-305" r="5" fill="gold"/>
+                                <circle cx="640" cy="-305" r="5" fill="purple"/>
                                 <text x="650" y="-280">- son</text>
                                 <circle cx="640" cy="-285" r="5" fill="silver"/>
                                 <text x="650" y="-260">- daughter</text>
