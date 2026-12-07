@@ -1,0 +1,9 @@
+body{background-color: #F5F5DC;}
+span.test {color: black;}
+span.rq {font-weight: normal;}
+.theme-percent-svg {
+  width: 100%;
+  max-width: 1000px;
+  height: 100%;
+  object-fit: contain; /* Prevents stretching */
+}
