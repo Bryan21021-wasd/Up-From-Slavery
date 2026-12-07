@@ -1,4 +1,6 @@
-window.onload = alert('Testing to ensure this works!');
+function init() {
+    var fieldset = document.getElementsByTagName('input');
+    }
 function showTone() {
 var tones = document.getElementsByClassName("tone");
 tones.classList.toggle("on")
@@ -15,3 +17,4 @@ function showProjects() {
 var projects = document.getElementsByClassName("project");
 projects.classList.toggle("on")
 }
+window.onload = init;
