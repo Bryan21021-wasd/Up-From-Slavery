@@ -11,19 +11,20 @@ tones.classList.toggle("on")
 function showTone() {
   var tones = document.getElementsByClassName("tone");
   for (var i = 0; i < tones.length; i++) {
-    tones[i].classList.toggle("on");
+    tones[i].classList.toggle("on");}
   }
-}
 function showPeople() {
-var people = document.getElementsByClassName("person");
-people.classList.toggle("on")
-}
+  var person = document.getElementsByClassName("person");
+  for (var i = 0; i < person.length; i++) {
+    person[i].classList.toggle("on");}
+  }
 function showHistRefs() {
-var HistRefs = document.getElementsByClassName("HistRef");
-HistRefs.classList.toggle("on")
-}
+  var HistRef = document.getElementsByClassName("HistRef");
+  for (var i = 0; i < HistRef.length; i++) {
+    HistRef[i].classList.toggle("on");}
+  }
 function showProjects() {
-var projects = document.getElementsByClassName("project");
-projects.classList.toggle("on")
-}
-window.onload = init;
+  var project = document.getElementsByClassName("project");
+  for (var i = 0; i < project.length; i++) {
+    project[i].classList.toggle("on");}
+  }
