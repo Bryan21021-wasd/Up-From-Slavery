@@ -29,8 +29,8 @@
                         <div><a href="readingview.html">Full Text</a></div>
                         <div class="dropdown"><a href="">Graphs and Data</a>
                             <div class="dropdown-content">
-                                <a href="GraphsAndData.html">Historical References</a>
-                                <a href="project-theme-output.html">People Frequency</a>
+                                <a href="project-theme-output.html">Historical References</a>
+                                <a href="PersonFrequencyGraph.html">People Frequency</a>
                             </div>
                         </div>
                     </nav>
