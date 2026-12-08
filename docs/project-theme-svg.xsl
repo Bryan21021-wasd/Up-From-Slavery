@@ -17,8 +17,24 @@
             
             <html>
                 <link type="text/css" href="project-theme.css" rel="stylesheet"/>
+                <link type="text/css" href="start-page.css" rel="stylesheet" />
+                <link type="text/css" href="dropdownMenu.css" rel="stylesheet" />
                 <head><title>Project Themes</title></head>
                 <body>
+                    <hr/>
+                    <nav>
+                        <div><a href="index.html">Home</a></div>   
+                        <div><a href="About.html">About</a></div>
+                        <div><a href="peoplepage.html">People in Booker T. Washington's Family</a></div>
+                        <div><a href="readingview.html">Full Text</a></div>
+                        <div class="dropdown"><a href="">Graphs and Data</a>
+                            <div class="dropdown-content">
+                                <a href="GraphsAndData.html">Historical References</a>
+                                <a href="project-theme-output.html">People Frequency</a>
+                            </div>
+                        </div>
+                    </nav>
+                    <hr/>
                     <h1>Project Themes Mentioned in Each Chapter</h1> <!-- KR goal is to create a bar graph that lists theme occurances in each chapter -->
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(150,12)">
