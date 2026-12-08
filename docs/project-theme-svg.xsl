@@ -7,7 +7,7 @@
     version="3.0">
     
     <xsl:output method="html" encoding="utf-8" doctype-system="about:legacy-compact" omit-xml-declaration="yes"/>
-    <xsl:variable name="UFS" select="document('../../xml/Up-From-Slavery.xml')"/>
+    <xsl:variable name="UFS" select="document('../xml/Up-From-Slavery.xml')"/>
     
     <xsl:variable name="xspacer" select="15"/>
     <xsl:variable name="yspacer" select="40"/>
