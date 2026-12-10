@@ -36,6 +36,7 @@
                         </div>
                     </nav>
                     <hr/>
+                    <div class="indent">
                     <h1>Project Themes Mentioned in Each Chapter</h1> <!-- KR goal is to create a bar graph that lists theme occurances in each chapter -->
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(150,12)">
@@ -86,6 +87,7 @@
                             <!--text x1="0" y1="0" x2="0" y2="{count(.//chapter*$yspacer)}"> </text-->
                         </g>
                     </svg>
+                    </div>
                     
                 </body>
             </html>

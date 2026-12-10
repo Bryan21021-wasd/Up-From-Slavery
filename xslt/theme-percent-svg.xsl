@@ -37,6 +37,7 @@
                         </div>
                     </nav>
                     <hr/>
+                    <div class="indent">
                     <h1>Pecentage of each Theme in each Chapter</h1>
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(150 10)">
@@ -95,6 +96,7 @@
                             
                         </g>
                     </svg>
+                    </div>
                 </body>
             </html>
     </xsl:result-document>

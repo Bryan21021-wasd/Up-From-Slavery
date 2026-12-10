@@ -39,6 +39,7 @@
                         </div>
                     </nav>
                     <hr/>
+                    <div class="indent">
                     <div>
                         <button onclick="showTone()">Show/Hide Tones</button>
                         <button onclick="showPeople()">Show/Hide People</button>
@@ -48,7 +49,7 @@
                     <ul>
                         <xsl:apply-templates select=".//chapter" mode="toc"/>
                     </ul> <!-- KR This should be making a table of contents of the chapters -->
-                    <div class="indent">
+                    
                     <xsl:apply-templates select=".//chapter"/>
                     <xsl:apply-templates select="/title"/>
                     <xsl:apply-templates select=".//p"/>

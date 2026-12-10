@@ -38,7 +38,7 @@
                         </div>
                     </nav>
                     <hr/>
-                    
+                    <div class="indent">
                     <h1>Persons in each chapter of Up From Slavery, by frequency</h1>
                     <p>Here is a list of all the people in T.Washington's family:<br/>
                         
@@ -54,7 +54,8 @@
                         -Portia Washington, daughter of Booker T. Washington.<br/>
                         -Booker Taliaferro Washington, elder son of Booker T. Washington.<br/>- Ernest Davidson Washington, younger son of Booker T. Washington.<br/>
                         Below is a scatter plot that shows the numbers of times that most of the people in Booker T. Washington's family are mentioned in each chapter. As the graph shows, the author talks about his family in a pattern. He starts with his family of origin in the beginning, then he doesn't talk about his family at all, eventually he focuses on his family of procreation.</p>
-                    <svg viewBox="0 0 1000 1000">
+                   
+                        <svg viewBox="0 0 1000 1000">
                         <g transform="translate(50,400)">
                             <xsl:for-each select=".//chapter">
                                 <xsl:variable name="pers-relation" select=".//person/@relation"/>
@@ -123,6 +124,7 @@
                             <text x="{-1*$xspacer}" y="{-17*$yspacer +5}">17</text>
                         </g>
                     </svg>
+                    </div>
                 </body>
             </html>
         </xsl:result-document>
