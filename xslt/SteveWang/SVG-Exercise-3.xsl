@@ -21,6 +21,20 @@
                 </head>
                 <body>
                     <h1>Persons in each chapter of Up From Slavery, by frequency</h1>
+                    <p>Here is a list of all the people in T.Washington's family:<br/>
+                        - John H. Washington, brother of Booker T. Washington.<br/>
+                        - Mrs. Olivia A. Washington, first wife of Booker T. Washington.<br/>
+                        - Mrs. Margaret James Washington, second wife of Booker T. Washington.<br/>
+                        - Mother of Booker T. Washington (no name given).<br/>
+                        - Maternal uncle of Booker T. Washington (his mother's half-brother, no name given).<br/>
+                        - Maternal aunt of Booker T. Washington (his mother's half-sister, no name given).<br/>
+                        - Amanda Washington, sister of Booker T. Washington.<br/>
+                        - Stepfather of Booker T. Washington (no name given).<br/>
+                        - James B. Washington, adopted brother of Booker T. Washington.<br/>
+                        - Portia Washington, daughter of Booker T. Washington.<br/>
+                        - Booker Taliaferro Washington, elder son of Booker T. Washington.<br/>
+                        - Ernest Davidson Washington, younger son of Booker T. Washington.<br/>
+                        Below is a scatter plot that shows the numbers of times that most of the people in T.Washington's family are mentioned in each chapter. As the graph shows, the author talks about his family in a pattern. He starts with his family of origin in the beginning, then he doesn't talk about his family at all, eventually he focuses on his family of procreation.</p>
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(50,400)">
                             <xsl:for-each select=".//chapter">
@@ -88,6 +102,8 @@
                             <text x="{-1*$xspacer}" y="{-15*$yspacer +5}">15</text>
                             <text x="{-1*$xspacer}" y="{-16*$yspacer +5}">16</text>
                             <text x="{-1*$xspacer}" y="{-17*$yspacer +5}">17</text>
+                            
+                            <text x="{8*$xspacer}" y="20" text-anchor="middle">VIII</text>
                         </g>
                     </svg>
                 </body>

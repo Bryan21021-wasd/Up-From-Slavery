@@ -1,4 +1,5 @@
 span.person.on {background-color: beige; font-weight: bold;}
 span.project.on {text-decoration: underline;}
 span.HistRef.on {color: blue;}
-span.tone.on {color:blue;}
+span.tone.on {color:red;}
+div.indent {margin-left: 100px; margin-right:100px;}

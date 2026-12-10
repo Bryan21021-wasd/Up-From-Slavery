@@ -25,19 +25,35 @@
                 <body>
                     <hr/>
                     <nav>
-                        <div class=""><a href="index.html">Home</a></div>   
+                        <div><a href="index.html">Home</a></div>   
                         <div><a href="About.html">About</a></div>
-                        <div><a href="peoplepage.html">People in Booker T. Washington's Family</a></div>
                         <div><a href="readingview.html">Full Text</a></div>
                         <div class="dropdown"><a href="">Graphs and Data</a>
                             <div class="dropdown-content">
+                                <a href="project-theme-output.html">Themes Frequency</a>
+                                <a href="theme-percent-output.html">Themes Percentage</a>
+                                <a href="PersonFrequencyGraph.html">People Frequency</a>
                                 <a href="GraphsAndData.html">Historical References</a>
-                                <a href="PersonFrequencyGraph.html">Person Frequency</a>
                             </div>
                         </div>
                     </nav>
                     <hr/>
+                    
                     <h1>Persons in each chapter of Up From Slavery, by frequency</h1>
+                    <p>Here is a list of all the people in T.Washington's family:<br/>
+                        
+                        -John H. Washington, brother of Booker T. Washington.<br/>
+                        -Mrs. Olivia A. Washington, first wife of Booker T. Washington.<br/>
+                        -Mrs. Margaret James Washington, second wife of Booker T. Washington.<br/>
+                        -Mother of Booker T. Washington (no name given).<br/>
+                        -Maternal uncle of Booker T. Washington (his mother's half-brother, no name given).<br/>
+                        -Maternal aunt of Booker T. Washington (his mother's half-sister, no name given).<br/>
+                        -Amanda Washington, sister of Booker T. Washington.<br/>
+                        -Stepfather of Booker T. Washington (no name given).<br/>
+                        -James B. Washington, adopted brother of Booker T. Washington.<br/>
+                        -Portia Washington, daughter of Booker T. Washington.<br/>
+                        -Booker Taliaferro Washington, elder son of Booker T. Washington.<br/>- Ernest Davidson Washington, younger son of Booker T. Washington.<br/>
+                        Below is a scatter plot that shows the numbers of times that most of the people in Booker T. Washington's family are mentioned in each chapter. As the graph shows, the author talks about his family in a pattern. He starts with his family of origin in the beginning, then he doesn't talk about his family at all, eventually he focuses on his family of procreation.</p>
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(50,400)">
                             <xsl:for-each select=".//chapter">
