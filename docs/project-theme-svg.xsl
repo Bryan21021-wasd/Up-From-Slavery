@@ -66,7 +66,7 @@
                                 
                             </xsl:for-each>
                             <line x1="0" y1="0" x2="0" y2="{count(.//chapter)*$yspacer}" stroke="black" stroke-width="2"/>
-                            <!--text x1="0" y1="0" x2="0" y2="{count(.//chapter*$yspacer)}"> </text-->
+                            <h2> This graph displays the number of times each theme is mentioned in each chapter. As seen in the reading view, sections of text that pertain to education or inequality were marked with theme. Text that was marked as "education" refer to Washington's time as a student and an educator. Text that was marked as "inequality" refer to any instance of inequality Washington faces personally or in general. As Washington faces difference aspects of life, the mentions of each theme fluctuate. For example, in Chapters 11 and 12, Washington is traveling in the Northern part of the country, so his mention of education decreases. </h2>
                         </g>
                     </svg>
                     

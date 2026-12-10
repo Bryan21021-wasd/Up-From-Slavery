@@ -74,6 +74,8 @@
                        </xsl:for-each>
                             
                             <line x1="0" y1="0" x2="0" y2="{count(.//chapter)*$yspacer}" stroke="black" stroke-width="2"/>
+                            <h2> This graph, works with the Project Theme graph to display the project themes as percentages. This graph marks what portion of each chapter is taken up by each theme. While a theme may not be mentioned many times, it may take up a significant portion of the chapter. The percentages offer a clearer idea as to how much education and inequality were discussed in each chapter of the book.</h2>
+                            
                             
                         </g>
                     </svg>
