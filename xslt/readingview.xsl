@@ -26,31 +26,33 @@
                 <body>
                     <hr/>
                     <nav>
-                        <div class=""><a href="index.html">Home</a></div>   
+                        <div><a href="index.html">Home</a></div>   
                         <div><a href="About.html">About</a></div>
-                        <div><a href="peoplepage.html">People in Booker T. Washington's Family</a></div>
                         <div><a href="readingview.html">Full Text</a></div>
                         <div class="dropdown"><a href="">Graphs and Data</a>
                             <div class="dropdown-content">
-                                <a href="project-theme-output.html">Project Themes</a>
-                                <a href="PersonFrequencyGraph.html">Person Frequency</a>
+                                <a href="project-theme-output.html">Themes Frequency</a>
+                                <a href="theme-percent-output.html">Themes Percentage</a>
+                                <a href="PersonFrequencyGraph.html">People Frequency</a>
+                                <a href="GraphsAndData.html">Historical References</a>
                             </div>
                         </div>
                     </nav>
+                    <hr/>
                     <div>
                         <button onclick="showTone()">Show/Hide Tones</button>
                         <button onclick="showPeople()">Show/Hide People</button>
                         <button onclick="showHistRefs()">Show/Hide Historical References</button>
                         <button onclick="showProjects()">Show/Hide Projects</button>
                     </div>
-                    <hr/>
                     <ul>
                         <xsl:apply-templates select=".//chapter" mode="toc"/>
                     </ul> <!-- KR This should be making a table of contents of the chapters -->
-                 
+                    <div class="indent">
                     <xsl:apply-templates select=".//chapter"/>
                     <xsl:apply-templates select="/title"/>
                     <xsl:apply-templates select=".//p"/>
+                    </div>
                 </body>
                 
             </html>

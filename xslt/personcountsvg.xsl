@@ -16,7 +16,11 @@
     <xsl:template match="$UFS">
     <xsl:result-document method="xhtml" indent="yes" href="svg-output.html">
         <html>
-            <head><title>Relatives of Booker T. Washington in "Up From Slavery"</title></head>
+            <head><title>Relatives of Booker T. Washington in "Up From Slavery"</title>
+                <link type="text/css" href="start-page.css" rel="stylesheet" />
+                
+                <link type="text/css" href="dropdownMenu.css" rel="stylesheet" />
+            </head>
             <body>
                 <h1>Relatives of Booker T. Washington in "Up From Slavery," by frequency</h1>
             <svg viewBox="0 0 1000 650">
