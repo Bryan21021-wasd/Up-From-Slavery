@@ -1,5 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300">
+   <hr/>
+   <nav>
+      <div>
+         <a href="index.html">Home</a>
+      </div>
+      <div>
+         <a href="About.html">About</a>
+      </div>
+      <div>
+         <a href="readingview.html">Full Text</a>
+      </div>
+      <div class="dropdown">
+         <a href="">Graphs and Data</a>
+         <div class="dropdown-content">
+            <a href="project-theme-output.html">Themes Frequency</a>
+            <a href="theme-percent-output.html">Themes Percentage</a>
+            <a href="PersonFrequencyGraph.html">People Frequency</a>
+            <a href="GraphsAndData.html">Historical References</a>
+         </div>
+      </div>
+   </nav>
+   <hr/>
    <g transform="translate(325,100)">
       <line x1="0"
             x2="480"
