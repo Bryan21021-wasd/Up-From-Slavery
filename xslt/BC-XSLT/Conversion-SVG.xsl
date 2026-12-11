@@ -15,11 +15,6 @@
     
     <xsl:template match="$UFS">
         <xsl:result-document method="xml" indent="yes" href="BC-KRGraph-Conversion.svg">
-            
-            <html>
-                <head><title>Project Themes</title></head>
-                <body>
-                    <h1>Project Themes Mentioned in Each Chapter</h1> <!-- KR goal is to create a bar graph that lists theme occurances in each chapter -->
                     <svg viewBox="0 0 1000 1000">
                         <g transform="translate(150,12)">
                             <line x1="570" x2="730" y1="-10" y2="-10" stoke-width="1" stroke="black"/>
@@ -70,8 +65,6 @@
                         </g>
                     </svg>
                     
-                </body>
-            </html>
         </xsl:result-document>
     </xsl:template>
 </xsl:stylesheet>
