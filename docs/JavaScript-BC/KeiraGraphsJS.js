@@ -16,4 +16,4 @@ function ShowPercent() {
     document.getElementById("TimesText").style.display = "inline";
     document.getElementById("PercentText").style.display = "none";
   }
-window.onload = Init()
+window.onload = Init;
