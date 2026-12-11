@@ -1,13 +1,19 @@
-function formatImage() {
-    document.getElementById("BC-SVG").style.display = "inline";
-    document.getElementById("BC-SVG").style.display = "inline";
+function Init() {
+    document.getElementById("Graph1").style.display = "inline";
+    document.getElementById("Graph2").style.display = "none";
+    document.getElementById("TimesText").style.display = "inline";
+    document.getElementById("PercentText").style.display = "none";
     }
-window.onload = formatImage();
-function hideImage() {
-    document.getElementById("BC-SVG").style.display = "none";
-    document.getElementById("BC-SVG").style.display = "none";
+function ShowPercent() {
+    document.getElementById("Graph1").style.display = "none";
+    document.getElementById("Graph2").style.display = "inline";
+    document.getElementById("PercentText").style.display = "inline";
+    document.getElementById("TimesText").style.display = "none";
   }
-  function showImage() {
-    document.getElementById("BC-SVG").style.display = "inline";
-    document.getElementById("BC-SVG").style.display = "inline";
+  function ShowTimes() {
+    document.getElementById("Graph1").style.display = "inline";
+    document.getElementById("Graph2").style.display = "none";
+    document.getElementById("TimesText").style.display = "inline";
+    document.getElementById("PercentText").style.display = "none";
   }
+window.onload = Init()

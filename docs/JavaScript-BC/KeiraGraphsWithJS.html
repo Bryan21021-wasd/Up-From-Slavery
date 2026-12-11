@@ -1,14 +1,44 @@
-<!DOCTYPE html>
-<html>
+<!DOCTYPE html
+  SYSTEM "about:legacy-compact">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<link type="text/css" href="../KeiraGraphsJS-CSS.css" rel="stylesheet" />
+    <link type="text/css" href="../start-page.css" rel="stylesheet" />
+    <link type="text/css" href="../dropdownMenu.css" rel="stylesheet" />
+    <script src="KeiraGraphsJS.js">/**/</script>
     <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <title>Project Themes</title>
     </head>
-    <body>
-        <span><img src="../xslt/BC-XSLT/Results/BC-SVG-3-results.svg" id="BC-SVG" class="BC-SVG" alt="A graph of the historical references throughout up from slavery"/></span>
-        <span><img src="../xslt/BC-XSLT/Results/BC-SVG-3-results.svg" id="Percantage" class="BC-SVG" alt="A graph of the historical references throughout up from slavery"/></span>
-        <div>
-            <button onclick="hideImage()">Hide Graph</button>
-            <button onclick="showImage()">Show Graph</button>
-        </div>
-    </body>
+            <hr />
+            <nav>
+                <div><a href="index.html">Home</a></div>
+                <div><a href="About.html">About</a></div>
+                <div><a href="readingview.html">Full Text</a></div>
+                <div class="dropdown"><a href="">Graphs and Data</a><div class="dropdown-content"><a href="project-theme-output.html">Themes Frequency</a><a href="theme-percent-output.html">Themes Percentage</a><a href="PersonFrequencyGraph.html">People Frequency</a><a href="GraphsAndData.html">Historical References</a></div>
+                </div>
+            </nav>
+            <hr />
+            <div class="indent">
+                <h1>Project Themes Mentioned in Each Chapter</h1>
+                <span><img src="../BC-KRGraph-Conversion.svg" id="Graph1" class="GraphTimes" alt="A graph of the amount of times a project theme appears in the text."/></span>
+                <span><img src="../BC-KRGraphPercent-Conversion.svg" id="Graph2" class="GraphPercentage" alt="A graph of the percentage of the text a project theme takes up."/></span>
+                <div>
+                    <button onclick="ShowPercent()">Change To Percentage</button>
+                    <button onclick="ShowTimes()">Change to Times in Text</button>
+                </div>
+                <h2 id="TimesText"> This graph displays the number of times each theme is mentioned in each chapter.
+                    As seen in the reading view, sections of text that pertain to education or inequality
+                    were marked with theme. Text that was marked as "education" refer to Washington's
+                    time as a student and an educator. Text that was marked as "inequality" refer to any
+                    instance of inequality Washington faces personally or in general. As Washington faces
+                    difference aspects of life, the mentions of each theme fluctuate. For example, in
+                    Chapters 11 and 12, Washington is traveling in the Northern part of the country, so
+                    his mention of education decreases. </h2>
+                <h2 id="PercentText"> This graph, works with the Project Theme graph to display the project themes as percentages.
+                    This graph marks what portion of each chapter is taken up by each theme. While a theme
+                    may not be mentioned many times, it may take up a significant portion of the chapter.
+                    The percentages offer a clearer idea as to how much education and inequality were
+                    discussed in each chapter of the book.</h2>
+                    </div>
+        </body>
 </html>
